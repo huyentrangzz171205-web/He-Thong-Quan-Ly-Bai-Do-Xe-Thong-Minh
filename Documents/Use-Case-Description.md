@@ -38,3 +38,46 @@
 ---
 
 *Nguồn: Báo cáo nhóm – Hệ thống quản lý bãi đỗ xe thông minh, trang 135–136.*
+
+
+---
+
+## UC02 – Đăng nhập hệ thống
+
+| Thuộc tính | Nội dung |
+|---|---|
+| Mã ca sử dụng | UC02 |
+| Tên ca sử dụng | Đăng nhập hệ thống |
+| Tác nhân chính | Người dùng (Chủ xe), Nhân viên vận hành bãi đỗ xe |
+| Điều kiện trước | Người dùng đã có tài khoản trên hệ thống |
+| Đảm bảo tối thiểu | Hệ thống cho phép người dùng đăng nhập lại nếu có lỗi xảy ra |
+| Điều kiện sau | Người dùng đăng nhập thành công và truy cập vào hệ thống |
+
+### 1. Luồng sự kiện chính
+
+1. Người dùng chọn chức năng "Đăng nhập" trên giao diện chính của hệ thống.
+2. Hệ thống hiển thị biểu mẫu đăng nhập (Email/SĐT, Mật khẩu).
+3. Người dùng nhập thông tin và nhấn nút "Xác nhận".
+4. Hệ thống kiểm tra thông tin đăng nhập.
+5. Hệ thống xác thực tài khoản.
+6. Hệ thống thông báo đăng nhập thành công và chuyển đến giao diện chính.
+
+### 2. Luồng ngoại lệ
+
+**3.1. Người dùng nhập thiếu thông tin**
+
+- 3.1.1. Hệ thống yêu cầu nhập đầy đủ thông tin.
+
+**4.1. Sai tài khoản hoặc mật khẩu**
+
+- 4.1.1. Hệ thống thông báo lỗi và yêu cầu nhập lại.
+
+**4.2. Tài khoản không tồn tại**
+
+- 4.2.1. Hệ thống gợi ý người dùng đăng ký tài khoản.
+
+**5.1. Tài khoản bị khóa**
+
+- 5.1.1. Hệ thống thông báo và yêu cầu liên hệ quản trị.
+
+*Nguồn: Báo cáo nhóm – Hệ thống quản lý bãi đỗ xe thông minh, trang 136–137.*
