@@ -1,0 +1,40 @@
+# Use Case Description – Đặc tả ca sử dụng
+
+## UC01 – Đăng ký tài khoản
+
+| Thuộc tính | Nội dung |
+|---|---|
+| Mã ca sử dụng | UC01 |
+| Tên ca sử dụng | Đăng ký tài khoản |
+| Tác nhân chính | Người dùng (Chủ xe) |
+| Điều kiện trước | Người dùng chưa có tài khoản trên hệ thống và đã tải ứng dụng hoặc truy cập website |
+| Đảm bảo tối thiểu | Hệ thống cho phép người dùng thực hiện lại thao tác đăng ký nếu có lỗi xảy ra |
+| Điều kiện sau | Tài khoản mới được tạo thành công và lưu trữ vào cơ sở dữ liệu |
+
+### 1. Luồng sự kiện chính
+
+1. Người dùng chọn chức năng "Đăng ký" trên giao diện chính của hệ thống.
+2. Hệ thống hiển thị biểu mẫu đăng ký gồm Email/SĐT, Mật khẩu và Biển số xe.
+3. Người dùng nhập đầy đủ thông tin yêu cầu và nhấn nút "Xác nhận".
+4. Hệ thống kiểm tra tính hợp lệ và tính duy nhất của thông tin (Email/SĐT chưa tồn tại).
+5. Hệ thống gửi mã xác thực (OTP) qua tin nhắn hoặc email.
+6. Người dùng nhập mã OTP để xác thực.
+7. Hệ thống thông báo đăng ký thành công và chuyển đến giao diện đăng nhập.
+
+### 2. Luồng ngoại lệ
+
+**4.1. Thông tin nhập vào không hợp lệ**
+
+- 4.1.1. Hệ thống hiển thị thông báo lỗi chi tiết tại các trường dữ liệu sai và yêu cầu nhập lại.
+
+**4.2. Tài khoản (Email/SĐT) đã tồn tại trên hệ thống**
+
+- 4.2.1. Hệ thống thông báo tài khoản đã được đăng ký và gợi ý người dùng sử dụng chức năng "Quên mật khẩu".
+
+**5.1. Người dùng nhập sai mã OTP**
+
+- 5.1.1. Hệ thống báo lỗi và yêu cầu người dùng nhập lại hoặc gửi lại mã mới.
+
+---
+
+*Nguồn: Báo cáo nhóm – Hệ thống quản lý bãi đỗ xe thông minh, trang 135–136.*
