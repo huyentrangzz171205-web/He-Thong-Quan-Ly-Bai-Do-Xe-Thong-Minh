@@ -4,87 +4,95 @@
 
 ## 1. Giới thiệu dự án
 
-Hệ thống quản lý bãi đỗ xe thông minh là đề tài được thực hiện nhằm tìm hiểu, khảo sát và phân tích yêu cầu cho một hệ thống hỗ trợ quản lý hoạt động bãi đỗ xe.
+Hệ thống quản lý bãi đỗ xe thông minh là dự án học tập theo nhóm, được thực hiện nhằm khảo sát, thu thập và phân tích yêu cầu cho một hệ thống hỗ trợ quản lý hoạt động bãi đỗ xe.
 
-Dự án hướng đến việc hỗ trợ theo dõi phương tiện ra vào, quản lý chỗ đỗ, vé gửi xe, thanh toán và hoạt động vận hành. Qua đó, hệ thống góp phần giải quyết những khó khăn trong quá trình quản lý bãi đỗ xe truyền thống.
-
-Đây là dự án học tập theo nhóm, tập trung vào giai đoạn khảo sát, thu thập, phân tích và mô hình hóa yêu cầu hệ thống.
+Dự án tập trung vào các nghiệp vụ như quản lý phương tiện ra/vào, quản lý vé gửi xe, vị trí đỗ, thanh toán và thống kê hoạt động. Qua đó, nhóm xây dựng các tài liệu đặc tả yêu cầu và mô hình hóa hệ thống bằng UML.
 
 ## 2. Thông tin dự án
 
-- **Tên đề tài:** Hệ thống quản lý bãi đỗ xe thông minh.
-- **Môn học:** Thu thập và phân tích yêu cầu.
-- **Nhóm thực hiện:** Nhóm 5.
-- **Số lượng thành viên:** 6.
-- **Giảng viên hướng dẫn:** ThS. Trần Hải Long.
+| Hạng mục | Thông tin |
+|---|---|
+| Tên dự án | Hệ thống quản lý bãi đỗ xe thông minh |
+| Môn học | Thu thập và phân tích yêu cầu |
+| Hình thức | Dự án học tập theo nhóm |
+| Nhóm thực hiện | Nhóm 5 |
+| Số lượng thành viên | 6 |
+| Giảng viên hướng dẫn | ThS. Trần Hải Long |
 
-## 3. Mục tiêu hệ thống
+## 3. Mục tiêu và phạm vi hệ thống
 
-- Hỗ trợ quản lý thông tin phương tiện và quá trình xe vào/ra bãi.
-- Theo dõi tình trạng chỗ đỗ xe.
-- Quản lý vé gửi xe và thông tin thanh toán.
-- Hỗ trợ quản lý doanh thu và thống kê hoạt động.
-- Cải thiện quy trình vận hành và giảm sai sót trong quá trình quản lý.
-
-## 4. Đối tượng sử dụng
-
-Các nhóm đối tượng chính được xác định trong quá trình phân tích gồm:
-
-- **Khách hàng:** Sử dụng dịch vụ gửi xe, tra cứu và thanh toán.
-- **Nhân viên bãi xe:** Thực hiện quản lý xe vào/ra, kiểm tra vé và hỗ trợ khách hàng.
-- **Quản trị viên:** Quản lý hệ thống và theo dõi hoạt động vận hành.
-- **Quản lý hệ thống:** Giám sát hoạt động, nhân sự và doanh thu.
-
-## 5. Phạm vi chức năng
-
-Một số nhóm chức năng chính được phân tích:
+Hệ thống hướng đến việc hỗ trợ:
 
 - Quản lý phương tiện vào và ra bãi.
-- Quản lý thông tin vé gửi xe.
-- Quản lý vị trí và tình trạng chỗ đỗ.
-- Quản lý thanh toán và tính phí gửi xe.
-- Tra cứu thông tin phương tiện.
-- Thống kê doanh thu và hoạt động bãi đỗ xe.
-- Quản lý thông tin và hoạt động của hệ thống.
+- Theo dõi vị trí và tình trạng chỗ đỗ xe.
+- Quản lý vé gửi xe và thông tin thanh toán.
+- Tra cứu lịch sử phương tiện.
+- Thống kê doanh thu và hoạt động vận hành.
+- Quản lý người dùng và cấu hình hệ thống.
 
-## 6. Nội dung thực hiện
+## 4. Công việc cá nhân phụ trách
 
-Dự án tập trung vào các công việc:
+**Thành viên nhóm 5 – Phụ trách các nội dung phân tích yêu cầu và mô hình hóa hệ thống.**
 
-- Tìm hiểu tổng quan bài toán và các hệ thống quản lý bãi đỗ xe.
-- Xây dựng kế hoạch khảo sát, phỏng vấn và bảng câu hỏi.
-- Thu thập, tổng hợp thông tin và xác định nhu cầu người dùng.
-- Xác định các tác nhân và yêu cầu chức năng của hệ thống.
-- Mô tả chi tiết các yêu cầu chức năng và quy trình xử lý.
-- Xây dựng các mô hình UML phục vụ phân tích hệ thống.
-- Tổng hợp và hoàn thiện tài liệu phân tích yêu cầu.
+Các công việc được phân công:
 
-## 7. Công việc cá nhân phụ trách
+- Phân tích bài toán, xác định các vấn đề và chức năng cần có của hệ thống.
+- Xác định các tác nhân tham gia và phân tích nhu cầu của từng nhóm.
+- Xây dựng danh sách yêu cầu chức năng cơ bản.
+- Mô tả chi tiết yêu cầu chức năng, quy trình thực hiện và các yêu cầu cụ thể.
+- Xây dựng bảng thuật ngữ (Glossary).
+- Tham gia thiết kế biểu đồ lớp tổng quan, xác định các lớp chính và mối quan hệ.
+- Mô tả thuộc tính, phương thức và ý nghĩa của các lớp.
 
-**Võ Thị Huyền Trang – Thành viên nhóm 5**
+## 5. Tài liệu phân tích nghiệp vụ
 
-Các nội dung được phân công và thực hiện:
+Các tài liệu được tổ chức trong thư mục [Documents](Documents/).
 
-- Phân tích bài toán, xác định những vấn đề chính của hệ thống bãi đỗ xe thông minh và các chức năng cần có.
-- Xác định các tác nhân tham gia hệ thống như khách hàng, nhân viên bãi xe và quản trị viên; phân tích nhu cầu của từng nhóm.
-- Xây dựng danh sách các yêu cầu chức năng cơ bản liên quan đến quản lý xe vào/ra, vé gửi xe và thanh toán.
-- Mô tả chi tiết các yêu cầu chức năng, bao gồm giới thiệu chức năng, quy trình thực hiện và các yêu cầu cụ thể.
-- Xây dựng bảng thuật ngữ nhằm thống nhất cách hiểu các khái niệm trong hệ thống.
-- Tham gia thiết kế biểu đồ lớp tổng quan, xác định các lớp chính và mối quan hệ giữa các lớp.
-- Mô tả các lớp trong biểu đồ lớp, bao gồm thuộc tính, phương thức và ý nghĩa.
+| Tài liệu | Nội dung |
+|---|---|
+| [Requirements](Documents/Requirements.md) | Danh sách và mô tả yêu cầu chức năng |
+| [Use Case Description](Documents/Use-Case-Description.md) | Đặc tả các ca sử dụng |
+| [Glossary](Documents/Glossary.md) | Bảng thuật ngữ nghiệp vụ |
+| [Class Diagram](Documents/Class-Diagram.md) | Biểu đồ lớp tổng quan |
+| [Class Descriptions](Documents/Class-Descriptions.md) | Mô tả thuộc tính và phương thức các lớp |
+| [Class Relationships](Documents/Class-Relationships.md) | Mô tả mối quan hệ giữa các lớp |
+| [BPMN](Documents/BPMN.md) | Mô hình hóa quy trình tiếp nhận xe vào bãi |
+| [RTM](Documents/RTM.md) | Ma trận truy vết yêu cầu |
+| [BA Case Study](Documents/BA-Case-Study.md) | Phân tích nghiệp vụ kiểm soát xe vào bãi |
 
-## 8. Kết quả đạt được
+## 6. Một số sơ đồ tiêu biểu
 
-Thông qua dự án, nhóm đã hoàn thành báo cáo phân tích yêu cầu hệ thống, bao gồm nội dung khảo sát, thu thập yêu cầu, mô tả chức năng và mô hình hóa hệ thống.
+### 6.1. Use Case tổng quan
 
-Về cá nhân, dự án giúp rèn luyện khả năng tìm hiểu bài toán nghiệp vụ, xác định tác nhân, phân tích yêu cầu chức năng, mô tả quy trình và sử dụng mô hình UML để biểu diễn hệ thống.
+![Use Case tổng quan](Documents/Use-Case-Tong-Quan.png)
 
-## 9. Tài liệu dự án
+### 6.2. Class Diagram
 
-- [Báo cáo cuối kỳ – Hệ thống quản lý bãi đỗ xe thông minh](./Bao-cao-He-thong-Quan-ly-Bai-do-xe-Thong-minh.pdf)
+![Class Diagram](Documents/Class-Diagram.png)
+
+### 6.3. BPMN – Quy trình tiếp nhận xe vào bãi
+
+![BPMN quy trình tiếp nhận xe vào bãi](Documents/BPMN-Quy-trinh-xe-vao.png)
+
+*Lưu ý: BPMN, RTM và BA Case Study là các tài liệu được xây dựng bổ sung cho Portfolio dựa trên nội dung phân tích của dự án nhóm, không phải toàn bộ đều là sản phẩm gốc trong báo cáo nhóm.*
+
+## 7. Kết quả và kiến thức thu được
+
+Thông qua dự án, tôi có cơ hội thực hành:
+
+- Tìm hiểu bài toán và xác định phạm vi hệ thống.
+- Phân tích tác nhân và yêu cầu chức năng.
+- Mô tả Use Case và quy trình nghiệp vụ.
+- Sử dụng Draw.io để mô hình hóa hệ thống.
+- Xây dựng và đối chiếu các tài liệu phân tích yêu cầu.
+- Làm việc với tài liệu phân tích trong một dự án nhóm.
+
+## 8. Báo cáo dự án
+
+[**Xem báo cáo cuối kỳ – Hệ thống quản lý bãi đỗ xe thông minh (PDF)**](Bao-cao-He-thong-Quan-ly-Bai-do-xe-Thong-minh.pdf)
 
 ---
 
-**Project type:** Group Academic Project  
+**Project Type:** Group Academic Project  
 **Domain:** Smart Parking Management  
-**Focus:** Requirements Elicitation & Analysis, Functional Requirements, UML Modeling
+**Focus:** Requirements Elicitation & Analysis, Functional Requirements, Use Case, UML, BPMN
