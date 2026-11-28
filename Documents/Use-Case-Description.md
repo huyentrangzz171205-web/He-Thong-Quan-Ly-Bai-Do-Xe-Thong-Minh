@@ -81,3 +81,47 @@
 - 5.1.1. Hệ thống thông báo và yêu cầu liên hệ quản trị.
 
 *Nguồn: Báo cáo nhóm – Hệ thống quản lý bãi đỗ xe thông minh, trang 136–137.*
+
+
+---
+
+## UC03 – Tìm kiếm bãi đỗ xe
+
+| Thuộc tính | Nội dung |
+|---|---|
+| Mã ca sử dụng | UC03 |
+| Tên ca sử dụng | Tìm kiếm bãi đỗ xe |
+| Tác nhân chính | Người dùng (Chủ xe) |
+| Điều kiện trước | Người dùng đã truy cập vào hệ thống (có thể đã đăng nhập hoặc chưa) |
+| Đảm bảo tối thiểu | Hệ thống vẫn hiển thị danh sách bãi đỗ xe nếu có lỗi xảy ra |
+| Điều kiện sau | Người dùng tìm được bãi đỗ xe phù hợp |
+
+### 1. Luồng sự kiện chính
+
+1. Người dùng chọn chức năng "Tìm kiếm bãi đỗ xe".
+2. Hệ thống hiển thị giao diện tìm kiếm.
+3. Người dùng nhập thông tin tìm kiếm.
+4. Người dùng nhấn "Tìm kiếm".
+5. Hệ thống xử lý yêu cầu tìm kiếm.
+6. Hệ thống hiển thị danh sách bãi đỗ phù hợp.
+7. Người dùng chọn bãi đỗ để xem chi tiết.
+
+### 2. Luồng ngoại lệ
+
+**3.1. Người dùng nhập thiếu hoặc sai thông tin**
+
+- 3.1.1. Hệ thống yêu cầu nhập lại.
+
+**4.1. Người dùng không thực hiện thao tác tìm kiếm**
+
+- 4.1.1. Hệ thống không xử lý và chờ thao tác.
+
+**5.1. Không tìm thấy bãi đỗ phù hợp**
+
+- 5.1.1. Hệ thống thông báo và gợi ý tìm kiếm khác.
+
+**5.2. Lỗi xảy ra khi xử lý tìm kiếm**
+
+- 5.2.1. Hệ thống thông báo lỗi và yêu cầu thử lại.
+
+*Nguồn: Báo cáo nhóm – Hệ thống quản lý bãi đỗ xe thông minh, trang 137–138.*
